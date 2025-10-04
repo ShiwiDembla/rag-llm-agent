@@ -1,0 +1,1 @@
+from docs_model import DocsModel
